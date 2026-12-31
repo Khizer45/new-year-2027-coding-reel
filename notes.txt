@@ -1,0 +1,68 @@
+new_year_2027: the year that got stuck in a loop
+================================================
+File: new-year-2027-reel.mp4  (1080x1920, 30 fps, 51 s, music + sound made in code, no voice)
+Cover: new-year-2027-cover.png
+
+Layout
+- Top: the scene. Bottom: real VS Code (explorer, tabs, autocomplete, minimap, terminal, status bar).
+- code/live/new_year_2027.py is typed live, each part just before it shows up on top.
+- At 42 s the run command is typed, Enter is pressed, red curtains close, the scene goes fullscreen
+  and the curtains open on the whole city celebrating.
+
+Story
+- 0-5 s     A swirl of particles gathers into a pair of neon glasses. "2026" glows inside the lenses.
+- 5-9 s     The lenses open and a city pours out of them, falling into a glowing ring on the water.
+- 9-18 s    Built like the castle sample: the ring rises into a blurry half-formed mass, sharpens into a
+            blue outline, then lights up warm gold from the bottom up. A star flares on top of the tower.
+- 18-28 s   Countdown 10 ... 00 inside the lenses. A band of light runs up the tower on every tick.
+- 28-31 s   THE TWIST: it hits 00... and nothing happens. The lenses go back to 2026, red and glitching,
+            the falling sparkles freeze in the air, the terminal prints T-00 T-00 T-00 forever.
+- 31-33 s   The 6 cracks open and unwinds into a 7. The lenses shatter. Drop: shehnai, dhol, fireworks.
+- 33-38 s   The sky fills with shells. Four rockets burst and their sparks gather into 2027.
+- 38-42 s   Four jets fly in and write 2027 in pink, gold, green and blue smoke.
+- 42-51 s   Curtains close, then open on the full screen: fireworks over the whole sky, anar fountains on
+            the waterfront, the tower in every colour, HAPPY NEW YEAR forms from particles.
+
+The twist, explained
+- The countdown runs in a loop: while year == 2026. Zero arrives, but nothing in the loop changes the
+  year, so it never ends (an infinite loop). The coder types the fix live, right while it is stuck:
+  def break_the_loop(y): """a 6 is a 7 that hasn't opened up yet"""
+- The logic: a 6 is a closed loop. Open the loop and straighten it, and you get a 7.
+  So 2026 only became 2027 when the 6 broke its loop. (New year message: break your loops.)
+
+Hooks (pick one for the first line)
+1. 2026 ends inside these glasses.   (used in the reel)
+2. My countdown hit zero... and it was still 2026.
+3. I coded New Year's Eve, and 2026 refused to end.
+
+Hidden details
+- The terminal counts real loop iterations while it is stuck (it climbs past 150,000).
+- The Burj tower's tip points exactly at the bridge of the glasses.
+- The 6 turns into a 7 particle by particle: the same sparks, just rearranged.
+- The falling sparkles freeze in mid-air while 2026 is stuck, and start falling again when the loop breaks.
+- The river keeps a rippling copy of everything, even the curtains' gold light and the jets' smoke.
+- The last line on screen is while True: celebrate()  (a loop you do want to keep running).
+
+Caption idea
+2026 got stuck in an infinite loop, so I had to break it myself. Happy New Year from my code to yours.
+
+Hashtags
+#happynewyear2027 #python #creativecoding #vscode #reels
+
+Check before posting
+- The music and every sound (shehnai-style tune, dhol, fireworks, crowd) are made in code with numpy,
+  so there is no copyright issue with the audio.
+- The tower is drawn as a stylised Burj-like skyscraper; no logos or brand names are used.
+
+Code
+- code/happy_new_year_2027.py : ONE file that makes the whole animation on your own PC (numpy, pillow, opencv-python).
+                               python happy_new_year_2027.py  -> window preview + happy_new_year_2027.mp4 with music
+                               (needs ffmpeg for the sound inside the mp4, otherwise you also get a .wav)
+                               --scale 1 for full 1080x1920, --fps 15 for faster, q / Esc closes the window
+- code/live/new_year_2027.py : the file typed in the video (runs on its own: python new_year_2027.py,
+                               prints the countdown, the stuck loop, and saves happy_new_year_2027.png)
+- code/film.py               : renders the reel (glasses, city, countdown, twist, fireworks, jets, curtains)
+- code/vscode_pane.py        : draws VS Code and the live typing
+- build/audio.py             : music and sound in numpy (reads build/typing_times.json and build/shells.json)
+- Render: python render.py  (4 parts in parallel, concat, music, mux). About 4 minutes on 4 CPUs.
+  Fonts go in fonts/ (see fonts/README.txt): JetBrains Mono, Montserrat, Inter and VS Code codicons.

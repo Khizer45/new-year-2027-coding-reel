@@ -1,0 +1,32 @@
+Design brief: a vertical 9:16 animated coding reel, 1080x1920, 30 fps, 51 seconds, mp4. Use Python (numpy, Pillow, OpenCV). No voice, no subtitles, English text only.
+
+LAYOUT
+- Top 2/3: the scene, made of thousands of glowing particles with bloom, on a dark night background with a river at the bottom that reflects everything.
+- Bottom 1/3: a real VS Code window in dark theme (activity bar icons, file explorer, tabs, line numbers, syntax colours, autocomplete popups, minimap, terminal, status bar). A real, runnable file new_year_2027.py is typed character by character with a blinking cursor. Each part of the code is typed just before that part appears in the scene above.
+- Hook on top for the first 3 seconds: "2026 ends inside these glasses."
+
+STORY AND TIMELINE
+0-5 s: A swirl of particles gathers into a pair of neon glasses (pink lenses, cyan bridge). "2026" glows inside the lenses.
+5-9 s: The lenses open and a city pours out of them, falling into a glowing ring of particles on the water.
+9-18 s: The city builds slowly, like a castle made of light: the ring rises into a blurry half-formed mass, sharpens into a thin blue outline, then lights up warm gold from the bottom up, very bright. In the middle stands a tall Burj Khalifa style tower; a star flares on its tip. The tip points exactly at the bridge of the glasses.
+18-28 s: Countdown 10 ... 00 inside the lenses. On every tick a band of light runs up the tower.
+28-31 s: THE TWIST: it reaches 00 and nothing happens. The lenses go back to 2026, red and glitching, the falling sparkles freeze in mid-air, and the terminal prints T-00 T-00 T-00 forever because the code is stuck in "while year == 2026". The coder types the fix live: def break_the_loop(y): """a 6 is a 7 that hasn't opened up yet""".
+31-33 s: The 6 cracks open and unwinds into a 7, particle by particle (same sparks, rearranged). The lenses shatter. The music drops: shehnai-style tune, dhol, fireworks, crowd cheering.
+33-38 s: The sky fills with firework shells in every colour. Four rockets burst and their sparks gather into "2027".
+38-42 s: Four jets fly in and write 2027 in pink, gold, green and blue smoke.
+42-43 s: The run command is typed in the terminal and Enter is pressed. Red curtains close.
+43-51 s: The curtains open on the full screen: fireworks over the whole sky, anar fountains along the waterfront, the tower glowing in every colour, starlight neon everywhere, and "HAPPY NEW YEAR" forms from particles. The last code line on screen is: while True: celebrate()
+
+HIDDEN DETAILS
+- The terminal counts real loop iterations while stuck (climbs past 150,000).
+- The sparkles start falling again the moment the loop breaks.
+- The river copies everything, even the curtains' gold light and the jets' smoke.
+
+AUDIO
+Make all music and sound in code with numpy (shehnai-style melody, dhol, typing clicks, firework bursts, crowd), so there is no copyright issue. Quiet and mysterious before the twist, full celebration after the drop.
+
+OUTPUT
+- The final mp4 and a cover image.
+- new_year_2027.py: the file typed in the reel, runnable on its own.
+- happy_new_year_2027.py: one file that runs in VS Code that plays the scene animation in a window and saves an mp4.
+- notes.txt with 3 hooks, the hidden details, a caption and 5 hashtags.

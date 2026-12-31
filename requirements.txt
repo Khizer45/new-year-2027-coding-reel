@@ -1,0 +1,9 @@
+# One-file animation (code/happy_new_year_2027.py) and the live file (code/live/new_year_2027.py)
+numpy
+pillow
+opencv-python
+# Full reel with the VS Code pane (code/film.py) also needs:
+scipy
+# Only if you convert .woff2 fonts to .ttf yourself:
+# fonttools
+# brotli

@@ -1,0 +1,15 @@
+# rendered output (the reel itself is too big for the repo)
+*.mp4
+*.wav
+*.m4a
+out/
+ny_*.png
+happy_new_year_2027.png
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+# fonts are downloaded by you (see README), not stored here
+fonts/*
+!fonts/README.txt
